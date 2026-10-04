@@ -1,0 +1,20 @@
+{
+  "sample_rate": 24000,
+  "n_fft": 1024,
+  "win_length": 1024,
+  "hop_length": 256,
+  "n_mels": 100,
+  "f_min": 20.0,
+  "f_max": 12000.0,
+  "mel_mean": 0.0,
+  "mel_std": 1.0,
+  "model_dim": 768,
+  "model_layers": 18,
+  "model_heads": 12,
+  "text_layers": 6,
+  "dropout": 0.1,
+  "flow_steps": 24,
+  "vocoder_base_channels": 384,
+  "vocoder_upsample_rates": [8, 8, 2, 2],
+  "vocoder_upsample_kernels": [16, 16, 4, 4]
+}
